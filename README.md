@@ -1,5 +1,5 @@
 # Optimised rust AOC solutions
-This repo contains my AOC 2025 solutions, which I'll be optimising over time.
+This repo contains my Advent of Code solutions, which I'll be optimising over time.
 
 # Goals
 1. Solutions must be generic
