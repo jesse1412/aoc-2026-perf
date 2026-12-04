@@ -5,46 +5,6 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "Debug executable 'day_09_p1'",
-            "type": "lldb",
-            "request": "launch",
-            "cargo": {
-                "args": [
-                    "run",
-                    "--bin=day_09_p1"
-                ]
-            },
-            "args": []
-        },
-        {
-            "name": "Debug executable 'day_08_p1'",
-            "type": "lldb",
-            "request": "launch",
-            "cargo": {
-                "args": [
-                    "run",
-                    "--bin=day_08_p1"
-                ]
-            },
-            "args": []
-        },
-        {
-            "name": "Run 'bench'",
-            "type": "lldb",
-            "request": "launch",
-            "cargo": {
-                "args": [
-                    "run",
-                    "--bin=bench",
-                    "--release",
-                ]
-            },
-            "env": {
-                "RUSTFLAGS": "-C target-cpu=native'"
-            },
-            "args": []
-        },
-        {
             "name": "Debug executable 'day_01_p1'",
             "type": "lldb",
             "request": "launch",
@@ -93,6 +53,78 @@
             "args": []
         },
         {
+            "name": "Debug executable 'day_03_p1'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "run",
+                    "--bin=day_03_p1"
+                ]
+            },
+            "args": []
+        },
+        {
+            "name": "Debug executable 'day_03_p2'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "run",
+                    "--bin=day_03_p2"
+                ]
+            },
+            "args": []
+        },
+        {
+            "name": "Debug executable 'day_04_p1'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "run",
+                    "--bin=day_04_p1"
+                ]
+            },
+            "args": []
+        },
+        {
+            "name": "Debug executable 'day_04_p2'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "run",
+                    "--bin=day_04_p2"
+                ]
+            },
+            "args": []
+        },
+        {
+            "name": "Debug executable 'day_05_p1'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "run",
+                    "--bin=day_05_p1"
+                ]
+            },
+            "args": []
+        },
+        {
+            "name": "Debug executable 'day_05_p2'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "run",
+                    "--bin=day_05_p2"
+                ]
+            },
+            "args": []
+        },
+        {
             "name": "Debug executable 'day_06_p1'",
             "type": "lldb",
             "request": "launch",
@@ -101,6 +133,178 @@
                     "run",
                     "--bin=day_06_p1"
                 ]
+            },
+            "args": []
+        },
+        {
+            "name": "Debug executable 'day_06_p2'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "run",
+                    "--bin=day_06_p2"
+                ]
+            },
+            "args": []
+        },
+        {
+            "name": "Debug executable 'day_07_p1'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "run",
+                    "--bin=day_07_p1"
+                ]
+            },
+            "args": []
+        },
+        {
+            "name": "Debug executable 'day_07_p2'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "run",
+                    "--bin=day_07_p2"
+                ]
+            },
+            "args": []
+        },
+        {
+            "name": "Debug executable 'day_08_p1'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "run",
+                    "--bin=day_08_p1"
+                ]
+            },
+            "args": []
+        },
+        {
+            "name": "Debug executable 'day_08_p2'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "run",
+                    "--bin=day_08_p2"
+                ]
+            },
+            "args": []
+        },
+        {
+            "name": "Debug executable 'day_09_p1'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "run",
+                    "--bin=day_09_p1"
+                ]
+            },
+            "args": []
+        },
+        {
+            "name": "Debug executable 'day_09_p2'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "run",
+                    "--bin=day_09_p2"
+                ]
+            },
+            "args": []
+        },
+        {
+            "name": "Debug executable 'day_10_p1'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "run",
+                    "--bin=day_10_p1"
+                ]
+            },
+            "args": []
+        },
+        {
+            "name": "Debug executable 'day_10_p2'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "run",
+                    "--bin=day_10_p2"
+                ]
+            },
+            "args": []
+        },
+        {
+            "name": "Debug executable 'day_11_p1'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "run",
+                    "--bin=day_11_p1"
+                ]
+            },
+            "args": []
+        },
+        {
+            "name": "Debug executable 'day_11_p2'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "run",
+                    "--bin=day_11_p2"
+                ]
+            },
+            "args": []
+        },
+        {
+            "name": "Debug executable 'day_12_p1'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "run",
+                    "--bin=day_12_p1"
+                ]
+            },
+            "args": []
+        },
+        {
+            "name": "Debug executable 'day_12_p2'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "run",
+                    "--bin=day_12_p2"
+                ]
+            },
+            "args": []
+        },
+        {
+            "name": "Run 'bench'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "run",
+                    "--bin=bench",
+                    "--release",
+                ]
+            },
+            "env": {
+                "RUSTFLAGS": "-C target-cpu=native'"
             },
             "args": []
         }
